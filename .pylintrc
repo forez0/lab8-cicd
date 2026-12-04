@@ -1,0 +1,9 @@
+[MAIN]
+# C, R  - стилістичні конвенції та рефакторинг-поради (як у завданні: --disable=C,R)
+# import-error - behave/selenium/allure встановлюються в етапі Install Dependencies,
+#                тобто ПІСЛЯ лінтингу
+# not-callable - хибне спрацювання: декоратори given/when/then у behave створюються динамічно
+disable=C,R,import-error,not-callable
+
+[FORMAT]
+max-line-length=120
